@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dati grezzi scaricati da Binance (70 ZIP mensili, rigenerabili)
+datasets/
+
+# Probabilita' walk-forward salvate (rigenerabili dai notebook)
+processed/
+
+# Dataset unito: decomprimi queste due righe se vuoi versionarlo (2-4 MB)
+# BTCUSDT_1h.parquet
+# BTCUSDT_1h.csv
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
